@@ -27,7 +27,7 @@ namespace Flux.Core.Rendering
             _staticMeshComponents.Add(Component);
             return true;
         }
-        public static bool Render()
+        public static bool Render(float d3lta)
         {   
             foreach (StaticMeshComponent smc in _staticMeshComponents)
             {
@@ -35,7 +35,7 @@ namespace Flux.Core.Rendering
                 if (wasRendered)
                     drawCount += smc.subMeshes.Length;
             }
-            Engine.window.Title = "Flux Engine | DrawCount: " + drawCount + " GameObjects: " + Engine.window.GetActiveScene().GetActors().Length + " Components: " + getComponentCount();
+            Engine.window.Title = "Flux Engine | DrawCount: " + drawCount + " GameObjects: " + Engine.window.GetActiveScene().GetActors().Length + " Components: " + getComponentCount() + $" FPS: {1/d3lta}";
             drawCount = 0;
             return true;
         }

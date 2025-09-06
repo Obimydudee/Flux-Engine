@@ -38,7 +38,7 @@ namespace Flux.Core
 
             _activeScene?.OnTick((float)args.Time);
             _activeScene?.TickActors((float)args.Time);
-            RenderManager.Render();
+            RenderManager.Render((float)args.Time);
             SwapBuffers();
         }
 

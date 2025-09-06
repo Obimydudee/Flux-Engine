@@ -30,7 +30,7 @@
 
   <ItemGroup>
     <Reference Include="Bass.Net">
-      <HintPath>..\..\..\Bass.Net.dll</HintPath>
+      <HintPath>Third Party Assemblies\Bass.Net.dll</HintPath>
     </Reference>
   </ItemGroup>
 
